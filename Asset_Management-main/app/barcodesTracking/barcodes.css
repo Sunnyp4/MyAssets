@@ -1,0 +1,20 @@
+.barcode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  page-break-inside: avoid;
+}
+
+.barcode-box {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #fff;
+  text-align: center;
+  page-break-inside: avoid;
+}
+
+.asset-name {
+  margin-top: 8px;
+  font-weight: 500;
+}
